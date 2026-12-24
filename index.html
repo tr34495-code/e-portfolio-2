@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Portfolio | นายณัฐพสิษฐ์ สารีพัน</title>
+  <!-- Google Fonts: Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span> NATTHAPHASIT<span class="accent">.EDU</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">หน้าแรก</a>
+        <a href="#about">ประวัติและแรงบันดาลใจ</a>
+        <a href="#skills">ทักษะ</a>
+        <a href="#projects">ผลงานและโครงงาน</a>
+        <a href="#activities">กิจกรรมและเกียรติบัตร</a>
+        <a href="#contact" class="btn-nav">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <div class="badge">
+          <i class="fas fa-graduation-cap"></i> E-Portfolio เตรียมเข้าศึกษาต่อระดับมหาวิทยาลัย
+        </div>
+        <h1>สวัสดีครับ ผม<br /><span class="highlight">นายณัฐพสิษฐ์ สารีพัน</span></h1>
+        <p class="hero-subtitle">
+          นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนธัญรัตน์<br />
+          มุ่งมั่นเข้าศึกษาต่อ <strong>คณะครุศาสตร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์</strong>
+        </p>
+        <p class="hero-desc">
+          หลงใหลในวิชา<strong>ประวัติศาสตร์ และสังคมศึกษา</strong> ทั้งไทยและสากล พร้อมผสานเทคโนโลยีสมัยใหม่เพื่อสร้างสรรค์สื่อการเรียนรู้ที่น่าสนใจ เข้าใจง่าย และปลูกฝังทักษะการคิดวิเคราะห์ให้กับผู้เรียนรุ่นใหม่
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-folder-open"></i> ดูผลงานของผม
+          </a>
+          <a href="#about" class="btn btn-outline">
+            <i class="fas fa-user"></i> รู้จักผมมากขึ้น
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image reveal">
+        <div class="image-frame">
+          <img src="assets/profile.jpg" alt="รูปโปรไฟล์ นายณัฐพสิษฐ์ สารีพัน" onerror="this.src='https://placehold.co/400x400/0F3D2E/D4AF37?text=Profile+Photo'" />
+          <div class="floating-card card-top">
+            <i class="fas fa-landmark"></i>
+            <span>ประวัติศาสตร์ & สังคม</span>
+          </div>
+          <div class="floating-card card-bottom">
+            <i class="fas fa-school"></i>
+            <span>โรงเรียนธัญรัตน์</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education Section -->
+  <section id="about" class="section bg-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">ABOUT & EDUCATION</span>
+        <h2>ประวัติส่วนตัว การศึกษา และเหตุผลที่อยากเรียนครุศาสตร์</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <h3><i class="fas fa-id-card"></i> ข้อมูลส่วนตัว</h3>
+          <ul class="info-list">
+            <li><strong>ชื่อ-นามสกุล:</strong> นายณัฐพสิษฐ์ สารีพัน</li>
+            <li><strong>ระดับชั้น:</strong> มัธยมศึกษาปีที่ 6</li>
+            <li><strong>สถานศึกษา:</strong> โรงเรียนธัญรัตน์</li>
+            <li><strong>ความสนใจหลัก:</strong> ประวัติศาสตร์ไทย, ประวัติศาสตร์สากล, สังคมศึกษา</li>
+            <li><strong>เป้าหมายการศึกษาต่อ:</strong> คณะครุศาสตร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์</li>
+          </ul>
+          <p class="sample-note">* สามารถแก้ไขเพิ่มเติมข้อมูลส่วนตัวที่ไม่ละเอียดอ่อนได้ในไฟล์ index.html</p>
+        </div>
+
+        <div class="about-card reveal">
+          <h3><i class="fas fa-graduation-cap"></i> ประวัติการศึกษา</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-year">2567 – ปัจจุบัน (ข้อมูลตัวอย่าง)</span>
+              <h4>ระดับมัธยมศึกษาตอนปลาย (ม.4 – ม.6)</h4>
+              <p>โรงเรียนธัญรัตน์ จังหวัดปทุมธานี</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2564 – 2566 (ข้อมูลตัวอย่าง)</span>
+              <h4>ระดับมัธยมศึกษาตอนต้น (ม.1 – ม.3)</h4>
+              <p>โรงเรียนธัญรัตน์ (สามารถแก้ไขเป็นสถานศึกษาเดิมได้)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="motivation-card reveal">
+        <div class="motivation-img">
+          <img src="assets/activity-school.jpg" alt="บรรยากาศโรงเรียนธัญรัตน์" onerror="this.src='https://placehold.co/450x320/0F3D2E/F8F5EC?text=Thanyarat+School'" />
+        </div>
+        <div class="motivation-text">
+          <h3><i class="fas fa-heart"></i> เหตุผลที่อยากเรียน “คณะครุศาสตร์”</h3>
+          <p>
+            ผมเชื่อว่า<strong>“ประวัติศาสตร์และสังคมศึกษา”</strong> ไม่ใช่เพียงวิชาที่เน้นการท่องจำปี พ.ศ. หรือเหตุการณ์ในอดีต แต่เป็นเครื่องมือสำคัญที่ช่วยให้ผู้เรียนเข้าใจรากเหง้าของสังคม วิเคราะห์สาเหตุและผลกระทบ รวมถึงปรับตัวอยู่ร่วมกับผู้อื่นในโลกยุคใหม่ได้อย่างมีเหตุผล
+          </p>
+          <p>
+            ผมตั้งเป้าหมายในการเข้าศึกษาต่อที่ <strong>คณะครุศาสตร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์ ในพระบรมราชูปถัมภ์</strong> เพื่อพัฒนาตนเองให้เป็นครูยุคใหม่ที่มีความเชี่ยวชาญทางวิชาการ สามารถนำสื่อดิจิทัล เทคโนโลยี และกระบวนการจัดการเรียนรู้เชิงรุก (Active Learning) มาประยุกต์ใช้ให้ห้องเรียนประวัติศาสตร์สนุก มีชีวิตชีวา และสร้างแรงบันดาลใจให้เยาวชนรุ่นต่อไปครับ
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SKILLS & ABILITIES</span>
+        <h2>ทักษะและความสามารถ</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-book-open"></i></div>
+          <h3>ด้านวิชาการและสังคมศาสตร์</h3>
+          <p>วิเคราะห์เหตุการณ์ประวัติศาสตร์ไทย-สากล สรุปเนื้อหาเป็นแผนผังความคิด และสืบค้นข้อมูลจากแหล่งอ้างอิงที่เชื่อถือได้</p>
+          <div class="skill-bar"><div class="skill-fill" style="--width: 90%;"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3>ด้านการสื่อสารและการถ่ายทอด</h3>
+          <p>การนำเสนอหน้าชั้นเรียน การเล่าเรื่องประวัติศาสตร์ให้เข้าใจง่าย การทำงานเป็นทีม และการเป็นผู้นำกลุ่ม</p>
+          <div class="skill-bar"><div class="skill-fill" style="--width: 85%;"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>ด้านเทคโนโลยีและสื่อดิจิทัล</h3>
+          <p>Canva, PowerPoint, Google Workspace และการสร้างสื่อเรียนรู้เว็บพื้นฐาน (HTML/CSS/JS)</p>
+          <div class="skill-bar"><div class="skill-fill" style="--width: 80%;"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-users"></i></div>
+          <h3>คุณลักษณะความเป็นครู</h3>
+          <p>มีความรับผิดชอบ ใจเย็น เปิดรับมุมมองที่หลากหลาย และพร้อมให้คำปรึกษาช่วยเหลือเพื่อนร่วมชั้น</p>
+          <div class="skill-bar"><div class="skill-fill" style="--width: 92%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section bg-dark">
+    <div class="container">
+      <div class="section-header light reveal">
+        <span class="section-tag gold">PROJECTS & WORKS</span>
+        <h2>ผลงานและโครงงาน <small class="sample-badge">(ข้อมูลตัวอย่าง)</small></h2>
+        <div class="line gold-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal">
+          <div class="project-img">
+            <img src="assets/project-1.jpg" alt="สื่อการเรียนรู้ไทม์ไลน์ประวัติศาสตร์ไทย" onerror="this.src='https://placehold.co/600x380/144d3a/d4af37?text=Project+1:+Thai+History'" />
+            <span class="project-tag">ข้อมูลตัวอย่าง</span>
+          </div>
+          <div class="project-body">
+            <h3>สื่อการเรียนรู้ไทม์ไลน์ประวัติศาสตร์ไทย</h3>
+            <p>รวบรวมเหตุการณ์สำคัญตั้งแต่สมัยสุโขทัยจนถึงรัตนโกสินทร์ ในรูปแบบอินโฟกราฟิกและเว็บไทม์ไลน์โต้ตอบได้ ช่วยให้นักเรียนทบทวนบทเรียนได้ง่ายขึ้น</p>
+            <div class="project-footer">
+              <span class="tech-tag">HTML/CSS</span>
+              <span class="tech-tag">ประวัติศาสตร์ไทย</span>
+              <a href="https://github.com/username/thai-history-timeline" target="_blank" rel="noopener" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal">
+          <div class="project-img">
+            <img src="assets/project-2.jpg" alt="โครงงานศึกษาประวัติศาสตร์ท้องถิ่นปทุมธานี" onerror="this.src='https://placehold.co/600x380/144d3a/d4af37?text=Project+2:+Local+History'" />
+            <span class="project-tag">ข้อมูลตัวอย่าง</span>
+          </div>
+          <div class="project-body">
+            <h3>โครงงานศึกษาประวัติศาสตร์ท้องถิ่นปทุมธานี</h3>
+            <p>สืบค้นเรื่องราวและวิถีชีวิตชุมชนริมแม่น้ำเจ้าพระยาในจังหวัดปทุมธานี จัดทำเป็นเอกสารประกอบการเรียนรู้และสื่อนำเสนอสำหรับรายวิชาสังคมศึกษา</p>
+            <div class="project-footer">
+              <span class="tech-tag">Canva</span>
+              <span class="tech-tag">โครงงานวิจัย</span>
+              <a href="https://github.com/username/pathumthani-local-history" target="_blank" rel="noopener" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal">
+          <div class="project-img">
+            <img src="assets/project-3.jpg" alt="คลังคำถามทบทวนประวัติศาสตร์สากล" onerror="this.src='https://placehold.co/600x380/144d3a/d4af37?text=Project+3:+World+History+Quiz'" />
+            <span class="project-tag">ข้อมูลตัวอย่าง</span>
+          </div>
+          <div class="project-body">
+            <h3>เว็บควิซทบทวนประวัติศาสตร์สากล</h3>
+            <p>แบบทดสอบออนไลน์ขนาดเล็กสำหรับเพื่อนร่วมชั้น เพื่อฝึกทบทวนเนื้อหาการปฏิวัติอุตสาหกรรม และสงครามโลกครั้งที่ 1-2 พร้อมเฉลยคำอธิบาย</p>
+            <div class="project-footer">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">ประวัติศาสตร์สากล</span>
+              <a href="https://github.com/username/world-history-quiz" target="_blank" rel="noopener" class="github-link">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities & Certificates Section -->
+  <section id="activities" class="section bg-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">ACTIVITIES & CERTIFICATES</span>
+        <h2>กิจกรรมและเกียรติบัตร <small class="sample-badge dark">(ข้อมูลตัวอย่าง)</small></h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="activities-grid">
+        <div class="activity-card reveal">
+          <div class="act-icon"><i class="fas fa-award"></i></div>
+          <div class="act-content">
+            <span class="act-year">2568 (ข้อมูลตัวอย่าง)</span>
+            <h3>การแข่งขันตอบปัญหาประวัติศาสตร์และสังคมศึกษา</h3>
+            <p>ตัวแทนนักเรียนเข้าร่วมกิจกรรมตอบปัญหาระดับเขตพื้นที่การศึกษา ฝึกทักษะการวิเคราะห์และการทำงานเป็นทีม</p>
+          </div>
+        </div>
+
+        <div class="activity-card reveal">
+          <div class="act-icon"><i class="fas fa-hands-helping"></i></div>
+          <div class="act-content">
+            <span class="act-year">2567 (ข้อมูลตัวอย่าง)</span>
+            <h3>กิจกรรมติวหนังสือเพื่อนช่วยเพื่อน (Peer Tutoring)</h3>
+            <p>ร่วมเป็นวิทยากรนักเรียนช่วยสรุปเนื้อหาวิชาประวัติศาสตร์ให้เพื่อนร่วมชั้นก่อนสอบกลางภาคและปลายภาค</p>
+          </div>
+        </div>
+
+        <div class="activity-card reveal">
+          <div class="act-icon"><i class="fas fa-certificate"></i></div>
+          <div class="act-content">
+            <span class="act-year">2567 (ข้อมูลตัวอย่าง)</span>
+            <h3>อบรมเชิงปฏิบัติการสื่อการสอนดิจิทัลยุคใหม่</h3>
+            <p>เรียนรู้การออกแบบสไลด์ อินโฟกราฟิก และการประยุกต์ใช้เครื่องมือออนไลน์สำหรับการจัดการเรียนรู้</p>
+          </div>
+        </div>
+
+        <div class="activity-card reveal">
+          <div class="act-icon"><i class="fas fa-users-cog"></i></div>
+          <div class="act-content">
+            <span class="act-year">2566 (ข้อมูลตัวอย่าง)</span>
+            <h3>ค่ายจิตอาสาและพัฒนาชุมชน</h3>
+            <p>ร่วมกิจกรรมจิตอาสาทำความสะอาดและช่วยจัดมุมหนังสือในห้องสมุดโรงเรียนธัญรัตน์</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">CONTACT</span>
+        <h2>ช่องทางติดต่อ</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="contact-box reveal">
+        <p class="contact-intro">
+          ยินดีรับคำแนะนำ ข้อเสนอแนะ หรือการติดต่อสอบถามเกี่ยวกับผลงานและการศึกษาต่อครับ<br />
+          <small>(ข้อมูลด้านล่างเป็นข้อมูลตัวอย่างเพื่อความปลอดภัย โปรดแก้ไขก่อนเผยแพร่จริง)</small>
+        </p>
+        <div class="contact-links">
+          <a href="mailto:natthaphasit.example@email.com" class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>อีเมล (ตัวอย่าง)</strong>
+              <span>natthaphasit.example@email.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/username" target="_blank" rel="noopener" class="contact-item">
+            <i class="fab fa-github"></i>
+            <div>
+              <strong>GitHub</strong>
+              <span>github.com/username</span>
+            </div>
+          </a>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>สถานศึกษา</strong>
+              <span>โรงเรียนธัญรัตน์ จังหวัดปทุมธานี</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 นายณัฐพสิษฐ์ สารีพัน — E-Portfolio เตรียมเข้าศึกษาต่อคณะครุศาสตร์ มหาวิทยาลัยราชภัฏวไลยอลงกรณ์</p>
+      <p class="footer-sub">ออกแบบและพัฒนาด้วย HTML, CSS และ JavaScript | รองรับ GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
